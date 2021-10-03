@@ -2,6 +2,11 @@ Welcome to the TeamMate wiki!
 
 Here is where we keep documentation on how to use TeamMate.
 
+## Development
+
+* [Pre-Requisites](Pre-Requisites)
+* [Building](Building)
+
 ## Persisted State
 
 * [Application Data](Application-Data)
