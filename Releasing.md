@@ -75,5 +75,7 @@ winget install -m <path-to-manifest>
 
 15. Create a PR in the winget-pkgs fork to contribute back to the main project. Go through the approval process.
 
-16. Done.
+16. Update GitVersion.yml in TeamMate with the next version and send a PR.
+
+17. Done.
 
