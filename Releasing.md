@@ -19,3 +19,16 @@ git push origin <version>
 ```
 
 4. The CD workflow will pick up the release, build and upload the MSIs to the Assets of the Release.
+
+5. Go to the tag and 
+
+6. Fork winget-pkgs if not yet forked. If previously forked, refresh it:
+
+```bash
+git remote add upstream https://github.com/microsoft/winget-pkgs.git
+git remote -v (check the upstream is set)
+git checkout master
+git fetch upstream
+git merge upstream/master
+git push origin master
+```
