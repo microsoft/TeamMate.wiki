@@ -53,9 +53,9 @@ winget hash -f <MSI path>
 
 10. In the manifest, update:
 
-> PackageVersion: <MajorMinorPatch>
-> InstallerUrl: <URL for the Microsoft.Tools.TeamMate.Production.msi>
-> InstallerSha256: <The sha256 value from above>
+* PackageVersion: <MajorMinorPatch>
+* InstallerUrl: <URL for the Microsoft.Tools.TeamMate.Production.msi>
+* InstallerSha256: <The sha256 value from above>
 
 11. Verify the syntax by executing the following command:
 
