@@ -27,55 +27,27 @@ git push origin <version>
 * Publish the release.
 * Copy the link to Microsoft.Tools.Teammate.Production.msi to your notes (e.g. https://github.com/microsoft/TeamMate/releases/download/0.1.1-ci.111%2BBranch.main.Sha.610914adb6897c1dea5ecd33af94e71c29b39a33/Microsoft.Tools.TeamMate.Production.msi). Will be needed below.
 
-6. Fork winget-pkgs if not yet forked. If previously forked, refresh it:
+6. If you have not installed wingetcreate, do so now:
 
 ```bash
-git remote add upstream https://github.com/microsoft/winget-pkgs.git
-git remote -v (check the upstream is set)
-git checkout master
-git fetch upstream
-git merge upstream/master
-git push origin master
+winget install wingetcreate
 ```
 
-7. In winget-pkgs, go to manifests\m\Microsoft\TeamMate.
-
-8. Create a new directory with the MajorMinorPatch version (e.g. 0.1.0.0).
-
-9. Copy the previous versions' Microsoft.TeamMate.yaml into the new directory.
-
-10. Download locally the release's Microsoft.Tools.TeamMate.Production.msi and run:
+7. Create the new manifest using wingetcreate. Note that by passing "-i", you will be prompted interactively to enter the installer URI (from above), etc./
 
 ```bash
-winget hash -f <MSI path>
-(Copy the sha256 value)
+wingetcreate.exe update -i -v <new version, e.g.: 0.1.3.0> -s Microsoft.TeamMate
 ```
 
-10. In the manifest, update:
-
-* PackageVersion: "MajorMinorPatch"
-* InstallerUrl: "URL for the Microsoft.Tools.TeamMate.Production.msi"
-* InstallerSha256: "The sha256 value from above"
-
-11. Verify the syntax by executing the following command:
+8. If for some reason the manifest is created but not submitted, submit the new manifest as a PR to microsoft/winget-pkgs:
 
 ```bash
-winget validate <path-to-manifest>
+wingetcreate.exe submit <path to manifest, e.g.: c:\temp\manifests\m\Microsoft\TeamMate\0.1.3.0>
 ```
 
-12. Test the install by executing the following command:
+9. Go through the approval process with the PR. Be patient, their volume is large, and they are doing their best.
 
-```bash
-winget install -m <path-to-manifest>
-```
+10. Update GitVersion.yml in TeamMate with the next version and send a PR.
 
-13. Boot TeamMate, verify it works.
-
-14. Commit and push.
-
-15. Create a PR in the winget-pkgs fork to contribute back to the main project. Go through the approval process.
-
-16. Update GitVersion.yml in TeamMate with the next version and send a PR.
-
-17. Done.
+11. Done.
 
