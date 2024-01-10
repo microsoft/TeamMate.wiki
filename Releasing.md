@@ -24,8 +24,9 @@ git push origin <version>
 * Add release notes using the "Auto-generate release notes".
 * Remove all entries that are bugs within the release itself (ones that were never public).
 * Uncheck "This is a pre-release".
+* Check "This is the latest release".
 * Publish the release.
-* Copy the link to Microsoft.Tools.Teammate.Production.msi to your notes (e.g. https://github.com/microsoft/TeamMate/releases/download/0.1.1-ci.111%2BBranch.main.Sha.610914adb6897c1dea5ecd33af94e71c29b39a33/Microsoft.Tools.TeamMate.Production.msi). Will be needed below.
+* Copy the link to Microsoft.Tools.Teammate.msi to your notes (e.g. https://github.com/microsoft/TeamMate/releases/download/0.1.1-ci.111%2BBranch.main.Sha.610914adb6897c1dea5ecd33af94e71c29b39a33/Microsoft.Tools.TeamMate.Production.msi). Will be needed below.
 
 6. If you have not installed wingetcreate, do so now:
 
