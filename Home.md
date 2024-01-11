@@ -6,6 +6,7 @@ Here is where we keep documentation on how to use TeamMate.
 
 * [Pre-Requisites](Pre-Requisites)
 * [Building](Building)
+* [Debugging](Debugging)
 * [Releasing](Releasing)
 
 ## Persisted State
