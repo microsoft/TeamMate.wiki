@@ -37,13 +37,13 @@ winget install wingetcreate
 7. Create the new manifest using wingetcreate. Note that by passing "-i", you will be prompted interactively to enter the installer URI (from above), etc./
 
 ```bash
-wingetcreate.exe update -i -v <new version, e.g.: 0.1.3.0> -s Microsoft.TeamMate
+wingetcreate.exe update -i -v <new version, e.g.: 0.1.3> -s Microsoft.TeamMate
 ```
 
 8. If for some reason the manifest is created but not submitted, submit the new manifest as a PR to microsoft/winget-pkgs:
 
 ```bash
-wingetcreate.exe submit <path to manifest, e.g.: c:\temp\manifests\m\Microsoft\TeamMate\0.1.3.0>
+wingetcreate.exe submit <path to manifest, e.g.: c:\temp\manifests\m\Microsoft\TeamMate\0.1.3>
 ```
 
 9. Go through the approval process with the PR. Be patient, their volume is large, and they are doing their best.
